@@ -1,0 +1,119 @@
+{
+    "schema_version": "8.1.0",
+    "updated_at": "2026-12-07",
+    "detected_country": "GLOBAL",
+    "region": "GLOBAL",
+    "region_note": "Global Live Safety Baseline (Dec 2026): Low-End 4GB/iGPU -> MSI 4.80.5 Lite / BS 5.12.108 | Mid/High PC -> BS 5.14.21 Qt5 or BS 5.22.91 Qt6 + MSI 5.22 verified safe across US/UK/CA/EU/PK/IN/BD/ID/BR.",
+    "patched_bluestacks": [
+        {
+            "name": "BlueStacks 4.240.30.1002 / 4.280.4.4002 (Legacy Bypass/Mod)",
+            "version": "4.240 - 4.280",
+            "status": "PATCHED / BAN RISK",
+            "risk": "HIGH BAN / BLACKLIST",
+            "reason": "Outdated Nougat32 signature & legacy bypasses flagged across PK, IN, BD, ID, BR, US, UK, CA, EU.",
+            "regions": "PK,IN,BD,ID,BR,US,UK,CA,EU,GLOBAL"
+        },
+        {
+            "name": "BlueStacks 5.9.300 - 5.10.250 (Flagged Pie64)",
+            "version": "5.9.300 - 5.10.250",
+            "status": "PATCHED / BLACKLIST",
+            "risk": "MATCHMAKING BLACKLIST",
+            "reason": "Patched in South Asia (PK/IN/BD) & ID telemetry updates; triggers bot/hacker lobby flags.",
+            "regions": "PK,IN,BD,ID"
+        },
+        {
+            "name": "BlueStacks 5.21.511 - 5.21.660 (Qt6 Transition)",
+            "version": "5.21.511 - 5.21.660",
+            "status": "PATCHED / UNSTABLE",
+            "risk": "BAN + MICRO-STUTTER",
+            "reason": "Qt6 integrity checks trigger verification disconnects & micro-stutter across NA/UK/EU/Asia.",
+            "regions": "PK,IN,BD,ID,US,UK,CA,EU"
+        },
+        {
+            "name": "BlueStacks 5.0 - 5.5 Custom Rooted/Bypass ISOs",
+            "version": "5.0.0 - 5.5.120 Mods",
+            "status": "PATCHED / UNSIGNED",
+            "risk": "HYPER-V / AC BLOCK",
+            "reason": "Unsigned modified HD-Player binaries blocked under Windows 11 HVCI & NA/UK/EU integrity checks.",
+            "regions": "US,UK,CA,EU,BR,GLOBAL"
+        }
+    ],
+    "patched_msi": [
+        {
+            "name": "MSI App Player 4.240.15.6305 / 4.280 (Legacy Repack)",
+            "version": "4.240 - 4.280",
+            "status": "PATCHED / HIGH BAN RISK",
+            "risk": "ACCOUNT BAN / 30-DAY FLAG",
+            "reason": "Legacy repack/bypass builds heavily flagged in PK, IN, BD, ID, BR & US/UK/CA.",
+            "regions": "PK,IN,BD,ID,BR,US,UK,CA,EU,GLOBAL"
+        },
+        {
+            "name": "MSI App Player 5.9.300.6315 / 5.10.200",
+            "version": "5.9.300 - 5.10.200",
+            "status": "PATCHED / BLACKLIST",
+            "risk": "LOBBY BLACKLIST",
+            "reason": "Triggers suspicious emulator signature warnings and high ping lobbies in PK/BD/IN.",
+            "regions": "PK,BD,IN"
+        },
+        {
+            "name": "MSI App Player 5.21.x Custom Repacks",
+            "version": "5.21.x Custom",
+            "status": "PATCHED / BLOCKED",
+            "risk": "UNSAFE BINARY",
+            "reason": "Tampered HD-Player binaries cause integrity kicks and proxy hook failures across US/UK/CA/EU/Asia.",
+            "regions": "PK,IN,BD,ID,US,UK,CA,EU,GLOBAL"
+        }
+    ],
+    "safe_bluestacks": [
+        {
+            "name": "BlueStacks 5.14.21.1004 Full Offline x64 (Clean Qt5)",
+            "version": "5.14.21.1004 (2.3 GB)",
+            "status": "TOP SAFE · 100% NATIVE",
+            "engine": "Qt5 Direct CDN · 2x-6x FPS + 0.50ms MMCSS",
+            "notes": "Direct official offline installer! Best ban-safe Qt5 stability & 100% AKD FPS scaling.",
+            "url": "https://cdn3.bluestacks.com/downloads/windows/nxt/5.14.21.1004/26a5440b147b9f4dd572002e7cb38f05/FullInstaller/x64/BlueStacksFullInstaller_5.14.21.1004_amd64_native.exe"
+        },
+        {
+            "name": "BlueStacks 5.12.108.1002 Full Offline x64 (Clean Qt5)",
+            "version": "5.12.108.1002 (2.3 GB)",
+            "status": "SAFE & CLASSIC ESPORTS",
+            "engine": "Qt5 Direct CDN · Ultra Low RAM + Full Proxy",
+            "notes": "Direct CDN build for zero-stutter combat on mid/low PCs across PK/IN/BD/BR/EU.",
+            "url": "https://cdn3.bluestacks.com/downloads/windows/nxt/5.12.108.1002/4f3a91d56c918b05a19fcbec12f534f7/FullInstaller/x64/BlueStacksFullInstaller_5.12.108.1002_amd64_native.exe"
+        },
+        {
+            "name": "BlueStacks 5.14.21.1004 Web Installer (Fast 0.9 MB)",
+            "version": "5.14.21.1004 (Web)",
+            "status": "SAFE · FAST INSTALLER",
+            "engine": "Qt5 Direct Micro · Auto Clean Deploy",
+            "notes": "Lightweight direct official stub (~900 KB) — quick download & install into AKD DOWNLOADS.",
+            "url": "https://cdn3.bluestacks.com/downloads/windows/nxt/5.14.21.1004/26a5440b147b9f4dd572002e7cb38f05/BlueStacksMicroInstaller_5.14.21.1004_native.exe"
+        },
+        {
+            "name": "BlueStacks 5.22.91.1029 Full Offline x64 (Latest Qt6)",
+            "version": "5.22.91.1029 (Qt6)",
+            "status": "VERIFIED · QT6 DUAL PROXY v8.1",
+            "engine": "Qt6 + GDI32 + UCRT · Full v8.1 Proxy",
+            "notes": "Verified with AKD v8.1 Qt6 + GDI32 SwapBuffers + MMCSS Games proxy.",
+            "url": "https://ak-build.bluestacks.com/public/app-player/windows/nxt/5.22.91.1029/ecc188d15e2d9bda64e7812a2b4d75e4/FullInstaller/x64/BlueStacksFullInstaller_5.22.91.1029_amd64_native.exe"
+        }
+    ],
+    "safe_msi": [
+        {
+            "name": "MSI App Player Official Direct Installer (MSI CDN Zip)",
+            "version": "5.22 Official (1 MB)",
+            "status": "OFFICIAL MSI · AUTO-EXTRACT",
+            "engine": "Direct download.msi.com · Safe Signed",
+            "notes": "Direct official MSI server download! Auto-extracts inside AKD DOWNLOADS for 1-click setup.",
+            "url": "https://download.msi.com/uti_exe/nb/MSI-APP-Player.zip"
+        },
+        {
+            "name": "MSI App Player 4.80.5 Lite Standalone (Low-End PC)",
+            "version": "4.80.5 Lite (472 MB)",
+            "status": "CLEAN LOW-END DIRECT .EXE",
+            "engine": "Archive Clean Direct · Low RAM 4GB",
+            "notes": "Direct offline executable for ultra-light 4GB PCs needing clean MSI smooth performance.",
+            "url": "https://archive.org/download/msi-app-player-lite-4.80.5/MSI%20App%20Player%20Lite%204.80.5.exe"
+        }
+    ]
+}
