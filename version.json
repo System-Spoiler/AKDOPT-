@@ -1,34 +1,11 @@
 {
-    "version": "8.1.0",
-    "version_tag": "v8.1.0",
-    "codename": "AKD AIM STUDIO v8.1.0 UNIVERSAL PRO",
-    "release_date": "2026-12-07",
-    "min_supported_version": "1.0.0",
-    "mandatory": false,
-    "download_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
-    "standalone_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
-    "emulators_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/emulators.json",
-    "standalone_sha256": "EF7379F753F2C7385A27EE02911C6BA93BCA20A67B24F9766ECCACA74785C70A",
-    "setup_sha256": "5A5C6D29C62ABC2D1C061F6F0FE6E6A0A4EAFB2598B363A24F0D0FDA28F03729",
-    "app_sha256": "EF7379F753F2C7385A27EE02911C6BA93BCA20A67B24F9766ECCACA74785C70A",
-    "components": {
-        "AKD_PC_SETTINGS.exe": "EF7379F753F2C7385A27EE02911C6BA93BCA20A67B24F9766ECCACA74785C70A",
-        "AKD_Setup.exe": "5A5C6D29C62ABC2D1C061F6F0FE6E6A0A4EAFB2598B363A24F0D0FDA28F03729",
-        "AKD.dll": "9CA35EB28B8BC64FF857357919BAAB40730166AF68BCF3221CEE7B470A801181",
-        "AKD_x86.dll": "E0226A32F57CDB8B4F11FE3ED724212E8C4E30718519ACC8CDDFAAA9FB2E60B7",
-        "AKD_Inject64.exe": "DF08C1B740BAAFBCEC99DBD0AF739E0C711E8F2875380728300CDD0B77E421C5",
-        "AKD_Inject32.exe": "26775E8DDFA453B010CFCAAA82ADC1E4367BC56241AD59242D7FBF4577FE6034",
-        "version.dll": "14E46D1791CB14AD20ECFF0D470351C3769E830AEA856B8091135530833C057E",
-        "dinput8.dll": "445BDCD527F8E6E13B641A369D26352814158FC2D991EDE40E96B3687E429274",
-        "core.bin": "8350E01EEA283CC60C11510B3D01710EB59552D8EBF6C33DB4E27168CE01D7F7",
-        "engine.dat": "C3B8B8C318D50BDB647C85DDBDA61C50CEFDABEE9417CBF964600C43FFDC26E3"
-    },
-    "changelog": [
-        "=== AKD AIM STUDIO v8.1.0 UNIVERSAL PRO ===",
+  "version": "v8.2.0",
+  "download_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
+  "sha256": "86FFE0EA9CF7D6187086FECD8B1204EE3116E9377E875E3EFDE85054CFF99C28",
+  "changelog": "=== AKD AIM STUDIO v8.2.0 UNIVERSAL PRO ===",
         "- Emulator Screen Smoother Integration (FF Config -> DPI & Hz): Split cleanly into Monitor Hz & Emulator Smoother and Mouse Polling Rate & DPI Sensor sub-tabs.",
         "- Strict Emulator-Only Targeting & Cursor Safety: Attaches exclusively to whitelisted emulators (HD-Player, LDPlayer, MEmu, Gameloop, Nox, MuMu), leaves OS hardware cursor 100% visible, and switches seamlessly between D3D11 WGC Optical Flow and the CPU Zero-Lag Pacer (<1% CPU) on integrated/low-end systems.",
         "- Maximize/Restore, Edge Drag-Resize & Responsive UI: Added titlebar Maximize button, WM_NCHITTEST border resize, working-area fit for 15-inch displays, ImGui-inspired layered Glass Card styling, and Volumetric rising fire animation.",
         "- <= 5 MB Active & Tray Memory Footprint: Compact aurora textures, single active sprite caching, and non-thrashing working-set trims when minimized.",
         "- Hardened Security & Flash 15s Gist Sync: Isolated <AKDSEC> slot so AntiReverse is 100% obfuscated, runtime [SealedGuard] MSIL SHA-256 verification, Dr0-Dr3 hardware breakpoint sweeps, salted AKDPKT03 SHA-256 archives, CAPI-signed binaries without hidden certutil spawns, and 15s Cloudflare /gist-live online subscription & revocation sync."
-    ]
 }
