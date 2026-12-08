@@ -1,11 +1,8 @@
 {
   "version": "v8.2.0",
   "download_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
+  "standalone_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
   "sha256": "86FFE0EA9CF7D6187086FECD8B1204EE3116E9377E875E3EFDE85054CFF99C28",
-  "changelog": "=== AKD AIM STUDIO v8.2.0 UNIVERSAL PRO ===",
-        "- Emulator Screen Smoother Integration (FF Config -> DPI & Hz): Split cleanly into Monitor Hz & Emulator Smoother and Mouse Polling Rate & DPI Sensor sub-tabs.",
-        "- Strict Emulator-Only Targeting & Cursor Safety: Attaches exclusively to whitelisted emulators (HD-Player, LDPlayer, MEmu, Gameloop, Nox, MuMu), leaves OS hardware cursor 100% visible, and switches seamlessly between D3D11 WGC Optical Flow and the CPU Zero-Lag Pacer (<1% CPU) on integrated/low-end systems.",
-        "- Maximize/Restore, Edge Drag-Resize & Responsive UI: Added titlebar Maximize button, WM_NCHITTEST border resize, working-area fit for 15-inch displays, ImGui-inspired layered Glass Card styling, and Volumetric rising fire animation.",
-        "- <= 5 MB Active & Tray Memory Footprint: Compact aurora textures, single active sprite caching, and non-thrashing working-set trims when minimized.",
-        "- Hardened Security & Flash 15s Gist Sync: Isolated <AKDSEC> slot so AntiReverse is 100% obfuscated, runtime [SealedGuard] MSIL SHA-256 verification, Dr0-Dr3 hardware breakpoint sweeps, salted AKDPKT03 SHA-256 archives, CAPI-signed binaries without hidden certutil spawns, and 15s Cloudflare /gist-live online subscription & revocation sync."
+  "standalone_sha256": "2008BE3C65F8FBE9D48E415AEA551FB3CE46D9EECB78DE7DB89A2BF6B3C13E20",
+  "changelog": "AKD AIM STUDIO v8.2.0 PRO - Ephemeral ECDH + ECDSA P-256 Server Auth, Server-Side Engine Key, Tray Fix & CFG Hardening"
 }
