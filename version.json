@@ -1,8 +1,8 @@
 {
-  "version": "v8.2.0",
-  "download_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
-  "standalone_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
-  "sha256": "0284B4B6F26587D917C013AD62776B500F8D5D6799F4940E95E5D7BBB061083B",
-  "standalone_sha256": "866455B1AD6DB80A697B6A3D0E838F8038CB5F886152EBB3ED04C2D2A953D765",
-  "changelog": "AKD AIM STUDIO v8.2.0 PRO - Ephemeral ECDH + ECDSA P-256 Server Auth, Server-Side Engine Key, Tray Fix & CFG Hardening"
+    "version":  "v8.3.0",
+    "download_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
+    "standalone_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
+    "sha256":  "04F45D71901442BE75F22877D09236DACD1F0645D66170AB626B7D52DB16DF26",
+    "standalone_sha256":  "51A2286D19BBC5FE7F252C12179D35BDAE8B1DE0976A75908388C81E1F70E2AE",
+    "changelog":  "AKD AIM STUDIO v8.2.0 PRO - Ephemeral ECDH + ECDSA P-256 Server Auth, Server-Side Engine Key, Tray Fix \u0026 CFG Hardening"
 }
