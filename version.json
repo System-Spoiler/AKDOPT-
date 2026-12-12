@@ -1,8 +1,8 @@
 {
-    "version":  "v8.3.0",
+    "version":  "v8.6.0",
     "download_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
     "standalone_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
-    "sha256":  "04F45D71901442BE75F22877D09236DACD1F0645D66170AB626B7D52DB16DF26",
-    "standalone_sha256":  "51A2286D19BBC5FE7F252C12179D35BDAE8B1DE0976A75908388C81E1F70E2AE",
+    "sha256":  "AE0CEAE6C4DE3A86EE0C2EB09F5B02FE7785115E1662CB4EC6434DDF8098F3AA",
+    "standalone_sha256":  "6C59E3A5C2AE943EA4C0F521FF8D2F8335B25D318DB0873E27D54E4499BF6E89",
     "changelog":  "AKD AIM STUDIO v8.2.0 PRO - Ephemeral ECDH + ECDSA P-256 Server Auth, Server-Side Engine Key, Tray Fix \u0026 CFG Hardening"
 }
