@@ -1,8 +1,9 @@
 {
-    "version":  "v8.6.0",
-    "download_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
+    "version":  "v9.0.0",
+    "url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
     "standalone_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
-    "sha256":  "AE0CEAE6C4DE3A86EE0C2EB09F5B02FE7785115E1662CB4EC6434DDF8098F3AA",
-    "standalone_sha256":  "6C59E3A5C2AE943EA4C0F521FF8D2F8335B25D318DB0873E27D54E4499BF6E89",
-    "changelog":  "AKD AIM STUDIO v8.2.0 PRO - Ephemeral ECDH + ECDSA P-256 Server Auth, Server-Side Engine Key, Tray Fix \u0026 CFG Hardening"
+    "changelog":  "=== AKD AIM STUDIO v9.0.0 UNIVERSAL PRO ===\n- Universal OLED Color Engine (Win10/11 + Core i5/Legacy iGPU): Full 5x5 DWM Color Matrix + GDI LUT + Screen Edge Vignette + Custom Real-Time Sliders (Black Crush, Contrast, Saturation, Brightness, R/G/B).\n- Custom Drag Macro Engine (FF Config -\u003e MACRO): Multi-preset Up/Down auto-drag with pixel, smoothness, step delay, return pull \u0026 trigger customization.\n- Auto RAM \u0026 Standby Cache Trimmer (MemReduct): Tray \u0026 background RAM threshold auto-purge + clean Windows 10 AppX/Revo uninstaller.\n- Cloud Live Sync \u0026 New Gist Relay: Seamless akd-proxy.vercel.app + Cloudflare Worker v9.0 sync, FPS Proxy v9.0, Win10 Taskbar Icon sync, and Installer Agreement.",
+    "min_version":  "v1.0.0",
+    "sha256":  "70CFF6B2019B356FAC7D5CFB64E53F705BA7E0F920D36FF3E9C56E0AB3168FF9",
+    "standalone_sha256":  "CC207F36840F2A911EEB4FD4D38E5BA73566CB7BCEDCA057CB18E9871A0B01B7"
 }
