@@ -1,9 +1,9 @@
 {
-    "version":  "v9.0.0",
+    "version":  "v9.3.0",
     "url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
     "standalone_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
-    "changelog":  "=== AKD AIM STUDIO v9.0.0 UNIVERSAL PRO ===\n- Universal OLED Color Engine (Win10/11 + Core i5/Legacy iGPU): Full 5x5 DWM Color Matrix + GDI LUT + Screen Edge Vignette + Custom Real-Time Sliders (Black Crush, Contrast, Saturation, Brightness, R/G/B).\n- Custom Drag Macro Engine (FF Config -\u003e MACRO): Multi-preset Up/Down auto-drag with pixel, smoothness, step delay, return pull \u0026 trigger customization.\n- Auto RAM \u0026 Standby Cache Trimmer (MemReduct): Tray \u0026 background RAM threshold auto-purge + clean Windows 10 AppX/Revo uninstaller.\n- Cloud Live Sync \u0026 New Gist Relay: Seamless akd-proxy.vercel.app + Cloudflare Worker v9.0 sync, FPS Proxy v9.0, Win10 Taskbar Icon sync, and Installer Agreement.",
+    "changelog":  "=== AKD AIM STUDIO v9.3.0 UNIVERSAL PRO ===\n- CC DESKTOP PAID VIP STUDIO + CUSTOMIZE THIS CC + EXPORT CC: Gated CC Desktop to VIP/Trial, added 12 built-in After Effects / Sapphire / RSMB presets + AKD1/AKD_2 looks, live parameter sliders (Black Crush, Contrast, Saturation, Vibrance, Exposure, S_Glow, S_Sharpen, RSMB Motion, Highlight RGB, Shadow Tint, Vignette Edge), and .cube 3D LUT / .akdcc preset export.\n- MACRO UP-DRAG 18PX + PERSISTENT CUSTOM PROFILE: Calibrated UP DRAG (SMOOTH) to -18px vertical drag with persistent custom sliders, trigger mode, and auto-launch restore.\n- SUBSCRIPTION LAST TAB + ZERO BUTTON OVERLAP: Moved Subscription to the last sidebar slot, fixed proportional ToggleSwitch right-edge anchoring, and added horizontal anti-overlap checks across all cards.\n- ZERO BSOD / ZERO PING SPIKES / WIN10+11 TASKBAR LOGO SYNC: Protected BstkDrv*/LdBoxDrv/WlanSvc/Dhcp/Dnscache, capped D3D GPU priority safely, kept physical NICs on autotuninglevel=normal, quarter-res cached vignette overlay, and Win10/11 class+WM taskbar icon recoloring.",
     "min_version":  "v1.0.0",
-    "sha256":  "70CFF6B2019B356FAC7D5CFB64E53F705BA7E0F920D36FF3E9C56E0AB3168FF9",
-    "standalone_sha256":  "CC207F36840F2A911EEB4FD4D38E5BA73566CB7BCEDCA057CB18E9871A0B01B7"
+    "sha256":  "84EB78F1EB60B8EC7A276D3E07379F1675D12FC46A9DAC6C666C2F44068D8E22",
+    "standalone_sha256":  "9B3137EEF1F1A1970EADEC490998E097C0813FAE529A1AF956123FDA51E93429"
 }
