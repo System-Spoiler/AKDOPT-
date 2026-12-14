@@ -1,9 +1,9 @@
 {
-    "version":  "v9.3.0",
-    "url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
-    "standalone_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
-    "changelog":  "=== AKD AIM STUDIO v9.3.0 UNIVERSAL PRO ===\n- CC DESKTOP PAID VIP STUDIO + CUSTOMIZE THIS CC + EXPORT CC: Gated CC Desktop to VIP/Trial, added 12 built-in After Effects / Sapphire / RSMB presets + AKD1/AKD_2 looks, live parameter sliders (Black Crush, Contrast, Saturation, Vibrance, Exposure, S_Glow, S_Sharpen, RSMB Motion, Highlight RGB, Shadow Tint, Vignette Edge), and .cube 3D LUT / .akdcc preset export.\n- MACRO UP-DRAG 18PX + PERSISTENT CUSTOM PROFILE: Calibrated UP DRAG (SMOOTH) to -18px vertical drag with persistent custom sliders, trigger mode, and auto-launch restore.\n- SUBSCRIPTION LAST TAB + ZERO BUTTON OVERLAP: Moved Subscription to the last sidebar slot, fixed proportional ToggleSwitch right-edge anchoring, and added horizontal anti-overlap checks across all cards.\n- ZERO BSOD / ZERO PING SPIKES / WIN10+11 TASKBAR LOGO SYNC: Protected BstkDrv*/LdBoxDrv/WlanSvc/Dhcp/Dnscache, capped D3D GPU priority safely, kept physical NICs on autotuninglevel=normal, quarter-res cached vignette overlay, and Win10/11 class+WM taskbar icon recoloring.",
-    "min_version":  "v1.0.0",
-    "sha256":  "84EB78F1EB60B8EC7A276D3E07379F1675D12FC46A9DAC6C666C2F44068D8E22",
-    "standalone_sha256":  "9B3137EEF1F1A1970EADEC490998E097C0813FAE529A1AF956123FDA51E93429"
+  "version": "v9.9.0",
+  "url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
+  "standalone_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
+  "min_version": "v1.0.0",
+  "sha256": "E8DDA8E5BF362F26527B38A3F630B19AF39317BB1671F55DAA340B12F7CB2D7E",
+  "standalone_sha256": "FA061FBD27B0836B8112C7A85EBB939738E71CAEDF13A59FAC8ACE3D63F6E92B",
+  "changelog": "=== AKD AIM STUDIO v9.9.0 UNIVERSAL ULTRA PRO ===\n- Zero-Flicker Atomic Scroll & Neutral UI: Added Win32 WS_CLIPCHILDREN | WS_CLIPSIBLINGS compositing, removed WM_SETREDRAW/RDW_ALLCHILDREN flash triggers during scrolling, kept tab switching & tray hide instant, and neutralized loud idle pink buttons on AKD-SETTINGS and AccentButton controls.\n- CC Desktop Pro Fixes & Topaz HD Clarity: Added instant Delete buttons for saved custom CC presets, complete 17-slider/RSMB/Sapphire/ProtectSkin/TopazHD persistence in .akdcc and .cube (# AKD_META), and GPU Topaz HD micro-clarity shaders + 2 new presets (TOPAZ 4K HD CLARITY PRO & RSMB FLUID VELOCITY MAX) with zero CPU overhead.\n- Account Cleanup & Cloud Sync: Removed obsolete manual Discord VIP ID linker while preserving official Discord Server invite & Gist/Staff VIP profile delivery, plus signed v9.9.0 Cloudflare Worker /api/v1/studio-config delivery."
 }
