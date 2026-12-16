@@ -3,7 +3,7 @@
   "url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
   "standalone_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
   "min_version": "v1.0.0",
-  "sha256": "9BF1B130205F0F7F667B0239C72A4E7C020F95FA13982A9C9DDE1797E6A258B6",
-  "standalone_sha256": "FC4A141D4ADA36F86CC5726A58266865BEEB625AD833E0E5023C04843BB7BE15",
+  "sha256": "43FDEEA82E05DC0754FFD6A4F5F8F8D5FDB044C885C98086BF3466569CC2D70E",
+  "standalone_sha256": "B7C267651D9316B4B736DF8BA865E8C561B6321E1911F707E85735D9A0F14F52",
   "changelog": "=== AKD AIM STUDIO v10.0.0 PREMIUM ===\n- F11 Fullscreen Monitor Color Re-assert + 1:1 Screen-Share Brightness Parity.\n- Embedded Region-Aware Precision Stabilizer inside FF Config -> STABILIZER (1-10 level synced automatically, India/Global auto-detect).\n- Full System Lag Eliminator + Free Fire Up-Drag Macro + LUT & Texture Studio Pro."
 }
