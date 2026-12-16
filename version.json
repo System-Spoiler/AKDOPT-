@@ -1,9 +1,9 @@
 {
-  "version": "v9.9.0",
+  "version": "v10.0.0",
   "url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
   "standalone_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
   "min_version": "v1.0.0",
-  "sha256": "E8DDA8E5BF362F26527B38A3F630B19AF39317BB1671F55DAA340B12F7CB2D7E",
-  "standalone_sha256": "FA061FBD27B0836B8112C7A85EBB939738E71CAEDF13A59FAC8ACE3D63F6E92B",
-  "changelog": "=== AKD AIM STUDIO v9.9.0 UNIVERSAL ULTRA PRO ===\n- Zero-Flicker Atomic Scroll & Neutral UI: Added Win32 WS_CLIPCHILDREN | WS_CLIPSIBLINGS compositing, removed WM_SETREDRAW/RDW_ALLCHILDREN flash triggers during scrolling, kept tab switching & tray hide instant, and neutralized loud idle pink buttons on AKD-SETTINGS and AccentButton controls.\n- CC Desktop Pro Fixes & Topaz HD Clarity: Added instant Delete buttons for saved custom CC presets, complete 17-slider/RSMB/Sapphire/ProtectSkin/TopazHD persistence in .akdcc and .cube (# AKD_META), and GPU Topaz HD micro-clarity shaders + 2 new presets (TOPAZ 4K HD CLARITY PRO & RSMB FLUID VELOCITY MAX) with zero CPU overhead.\n- Account Cleanup & Cloud Sync: Removed obsolete manual Discord VIP ID linker while preserving official Discord Server invite & Gist/Staff VIP profile delivery, plus signed v9.9.0 Cloudflare Worker /api/v1/studio-config delivery."
+  "sha256": "9BF1B130205F0F7F667B0239C72A4E7C020F95FA13982A9C9DDE1797E6A258B6",
+  "standalone_sha256": "FC4A141D4ADA36F86CC5726A58266865BEEB625AD833E0E5023C04843BB7BE15",
+  "changelog": "=== AKD AIM STUDIO v10.0.0 PREMIUM ===\n- F11 Fullscreen Monitor Color Re-assert + 1:1 Screen-Share Brightness Parity.\n- Embedded Region-Aware Precision Stabilizer inside FF Config -> STABILIZER (1-10 level synced automatically, India/Global auto-detect).\n- Full System Lag Eliminator + Free Fire Up-Drag Macro + LUT & Texture Studio Pro."
 }
