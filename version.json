@@ -3,7 +3,7 @@
   "url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
   "standalone_url": "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
   "min_version": "v1.0.0",
-  "sha256": "B8CEEF1813C0A55D4FD6F43BF39B1CC093F7D038F980F055CAF6CC958A6270A1",
-  "standalone_sha256": "1632CA5932AE0DEC79BAA70629E124D17466700B7DF29751BAFB2A3E09B78C52",
-  "changelog": "=== AKD AIM STUDIO v10.1.0 PREMIUM ===\n- Clownfish-Style Audio Setup & 1-Click Virtual Driver Installer: Install VB-Audio Virtual Cable directly in-app or in AKD_Setup, pick any active Microphone to connect/route, and auto-switch/restore Windows Default Mic.\n- Unified Gapless 48kHz Audio Bus: Live Mic Passthrough + Soundboard Clips + App/Window Audio Share mixed cleanly with Dual Hear-Myself (Mic Monitor) & Speaker Monitor sliders + Mutes.\n- Live 3-Channel VU Meters & TX Telemetry: Real-time MIC IN, MIC OUT (TX), and SPEAKER MONITOR dB bars + signal & byte counters.\n- Setup FFmpeg Direct Installer + F11 Fullscreen Color Re-assert + 25-Step Interactive Tour + Full Preset Sync."
+  "sha256": "997ED02B1CF682E435BEF06A5E72B539E960BCE437DF6FE6405474D0159A8CEE",
+  "standalone_sha256": "2123C479CDCB884108BDE5A3B3741F252F8602D37B2973F4BCE3C6FB91CBF89C",
+  "changelog": "=== AKD AIM STUDIO v10.1.0 PREMIUM ===\n- Native x64 Windows Audio APO Module (akd_apo.dll): Clownfish-style 1-time install directly onto selected Hardware Microphone (stops Audiosrv -> registers APO & FxProperties -> restarts Audiosrv) — works in Discord/Free Fire without switching mic!\n- Zero-Stutter Event-Driven Audio Engine: timeBeginPeriod(1) + CALLBACK_EVENT OS wakeups + 6x40ms pinned WaveOutRing eliminating choppy playback.\n- Dual Hear-Myself (Mic Monitor) & Speaker Monitor Sliders + Real-Time 3-Channel VU Meters (with live audiodg.exe APO telemetry) + Per-App Loopback Share + FFmpeg Auto-Installer."
 }
