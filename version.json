@@ -1,0 +1,9 @@
+{
+    "standalone_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
+    "version":  "v10.7.0",
+    "min_version":  "v1.0.0",
+    "sha256":  "2C3DD56E0E92D69036D0CE4C4BA0625185FF7A2DBDA6AA2C5C56022B781AF03F",
+    "changelog":  "=== AKD AIM STUDIO v10.7.0 PRO ===\n- GDIGRAB 60FPS RECORDING \u0026 STREAMING FIXED: Removed invalid -thread_queue_size 1024 on desktop input, clamped screen bounds, libx264 ultrafast, Quality Presets, and Mic/System Audio toggles.\n- SOUNDBOARD FLICKER-FREE + EARS OFF + 1000% BOOST: Double-buffered VU meters, strict EARS OFF mute, and 0-1000% Mic/Discord boost.\n- VOICE CHANGER SMOOTH BUFFER + CLARITY: Smoother 3-slot lookahead for Hear My Voice + 85Hz HPF + RMS Noise Gate.\n- USAGE GUIDE MOVED TO 2ND LAST: Updated with all v10.7.0 features.",
+    "url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
+    "standalone_sha256":  "0B9C5D3DFDD612D1A5433B39B7C427BB997405C3E7A3ABFD4FE153163C95FC4A"
+}
