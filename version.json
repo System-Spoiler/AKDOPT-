@@ -1,9 +1,0 @@
-{
-    "version":  "v10.3.0",
-    "url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_Setup.exe",
-    "standalone_url":  "https://raw.githubusercontent.com/System-Spoiler/AKDOPT-/main/AKD_PC_SETTINGS.exe",
-    "min_version":  "v1.0.0",
-    "sha256":  "E2F9397D8982EB985EAE77DE4B9E2D86AFCF5F0F19CF8C24522D11069EC3B3BE",
-    "standalone_sha256":  "52613067B6BA738D9807DF1D2FAC4384263DF779B04B2F9F65D444185F7EDEB6",
-    "changelog":  "=== AKD AIM STUDIO v10.3.0 MEGA UPDATE ===\n- Unified 5-Step Setup \u0026 Clean Uninstaller (AKD_Setup.exe): Single flicker-free wizard (Agreement -\u003e Fast CDN Requirements with locked Continue during download -\u003e Auto-Upgrade Location eliminating duplicate v5.x Control Panel entries -\u003e Deploy -\u003e Complete) + clean AKD APO unbind on uninstall.\n- Enhanced FF Config Stabilizer + Ã¢Å¡Â¡ Auto-Adapt: Calibrated nonlinear drag curve + automatic monitor Hz / cursor DPI / emulator detection.\n- Permanent NEW / Ã¢Ëœâ€¦ Tag Persistence: Visited tabs and sub-tabs clear badges on disk permanently.\n- Soundboard FREE + Clownfish APO Router: 48kHz real-time C++ APO mic mixing + unlimited clips + global hotkeys.\n- Live Stream Studio \u0026 LUT Restore: Free Screen/Window capture, scenes, CC grading, RTMP + 1-click Restore LUTs, plus VIP OBS/PRISM Optimizer.\n- Anti-Spoof Multi-Anchor Cloud Security: Hardware-anchored UTC new-user trial (1-7 days independent of global free_trial) + ECDSA/ECDH proof verification."
-}
